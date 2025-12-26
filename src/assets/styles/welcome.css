@@ -1,0 +1,28 @@
+.welcome-container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+
+  flex-direction: column-reverse;
+}
+
+.welcome-data {
+  margin: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.welcome-card {
+  margin-bottom: 1rem;
+}
+.welcome-card h1 {
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.welcome-card p {
+  margin: 0.5rem 0;
+  opacity: 60%;
+  line-height: 1.5rem;
+}

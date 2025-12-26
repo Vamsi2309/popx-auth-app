@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-family: "Rubik", sans-serif;
+
+  /* Backgrounds */
+  --background-color: #f7f8f9;
+  --background-border: #cbcbcb;
+
+  /*input fild border*/
+  --filed-border: #919191;
+
+  /* Brand colors */
+  --primary-color: #6c25ff;
+  --primary-light-color: #6c25ff4b;
+
+  /* text colors */
+  --primary-text-color: #1d2226;
+
+  /* utility */
+  --mandatory-star-color: #dd4a3d;
+  --white-color: #ffffff;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+.app-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--white-color);
+}
+
+.app-container {
+  width: 22rem;
+  height: 90%;
+  /* border: 1px solid blue; */
+  background-color: var(--background-color);
+  display: flex;
+  flex-direction: column;
+  margin: 0.5rem;
+  border: 1.1px solid var(--background-border);
+}
